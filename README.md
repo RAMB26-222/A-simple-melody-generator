@@ -63,3 +63,12 @@ C 4 4
 - Matplotlib — построение осциллограммы.
 - SciPy — запись WAV.
 - sounddevice — воспроизведение звука.
+
+## Источники
+
+- [Note names, MIDI numbers and frequencies — Joe Wolfe](https://phys.unsw.edu.au/jw/notes.html) — расчёт частот нот.
+- [Theory and Techniques of Electronic Music — Miller Puckette, раздел 4.1](https://msp.ucsd.edu/~msp/techniques/v0.07/book.pdf) — описание звуковой огибающей ADSR.
+- [NumPy: Quickstart](https://numpy.org/doc/stable/user/quickstart) — работа с массивами и вычислениями.
+- [SciPy: запись WAV-файлов](https://docs.scipy.org/doc/scipy/reference/generated/scipy.io.wavfile.write.html) — сохранение звукового сигнала.
+- [Matplotlib: сохранение графиков](https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.savefig.html) — сохранение осциллограммы.
+- [python-sounddevice: воспроизведение звука](https://python-sounddevice.readthedocs.io/en/latest/api/convenience-functions.html) — воспроизведение сигнала.
